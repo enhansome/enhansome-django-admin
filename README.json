@@ -141,7 +141,7 @@
                 "open_issues": 302,
                 "owner": "darklow",
                 "repo": "django-suit",
-                "stars": 2402,
+                "stars": 2403,
                 "topics": [
                   "django",
                   "django-admin"
@@ -207,7 +207,7 @@
                 "open_issues": 178,
                 "owner": "farridav",
                 "repo": "django-jazzmin",
-                "stars": 1888,
+                "stars": 1887,
                 "topics": [
                   "admin",
                   "adminlte",
@@ -586,8 +586,8 @@
                 "id": 6704888,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-19T18:25:38Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-21T21:25:35Z",
+                "open_issues": 13,
                 "owner": "django-import-export",
                 "repo": "django-import-export",
                 "stars": 3335,
@@ -669,7 +669,7 @@
                 "open_issues": 36,
                 "owner": "ivelum",
                 "repo": "djangoql",
-                "stars": 1147,
+                "stars": 1148,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:24:52.771Z"
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T09:56:41.831Z",
+    "last_updated": "2026-11-22T09:54:05.337Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
