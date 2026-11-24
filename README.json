@@ -42,7 +42,7 @@
                 "open_issues": 7,
                 "owner": "newpanjing",
                 "repo": "simpleui",
-                "stars": 3832,
+                "stars": 3831,
                 "topics": [
                   "admin-template",
                   "django",
@@ -74,7 +74,7 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T10:49:35Z",
+                "last_commit": "2026-11-24T12:19:30Z",
                 "open_issues": 6,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
@@ -235,7 +235,7 @@
                 "open_issues": 1,
                 "owner": "otto-torino",
                 "repo": "django-baton",
-                "stars": 997,
+                "stars": 998,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:24:52.771Z"
@@ -333,7 +333,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-17T12:24:16Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "SmartBase-SK",
                 "repo": "django-smartbase-admin",
                 "stars": 131,
@@ -450,7 +450,7 @@
                 "open_issues": 43,
                 "owner": "jazzband",
                 "repo": "django-tinymce",
-                "stars": 1356,
+                "stars": 1357,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:24:52.771Z"
@@ -468,7 +468,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-01T06:53:54Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "fabiocaccamo",
                 "repo": "django-colorfield",
                 "stars": 658,
@@ -586,8 +586,8 @@
                 "id": 6704888,
                 "language": "Python",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-22T14:15:05Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-24T11:41:25Z",
+                "open_issues": 12,
                 "owner": "django-import-export",
                 "repo": "django-import-export",
                 "stars": 3335,
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T10:54:29.664Z",
+    "last_updated": "2026-11-24T12:37:12.157Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
