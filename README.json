@@ -74,7 +74,7 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T12:19:30Z",
+                "last_commit": "2026-11-25T10:21:36Z",
                 "open_issues": 6,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
@@ -165,7 +165,7 @@
                 "open_issues": 23,
                 "owner": "fabiocaccamo",
                 "repo": "django-admin-interface",
-                "stars": 2050,
+                "stars": 2049,
                 "topics": [
                   "admin",
                   "colors",
@@ -231,7 +231,7 @@
                 "id": 81565159,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-06T14:13:14Z",
+                "last_commit": "2026-11-25T09:49:33Z",
                 "open_issues": 1,
                 "owner": "otto-torino",
                 "repo": "django-baton",
@@ -587,7 +587,7 @@
                 "language": "Python",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-24T11:41:25Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "django-import-export",
                 "repo": "django-import-export",
                 "stars": 3335,
@@ -714,7 +714,7 @@
                 "open_issues": 23,
                 "owner": "django-admin-tools",
                 "repo": "django-admin-tools",
-                "stars": 889,
+                "stars": 888,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -742,7 +742,7 @@
                 "open_issues": 4,
                 "owner": "ebertti",
                 "repo": "django-admin-easy",
-                "stars": 501,
+                "stars": 500,
                 "topics": [
                   "django",
                   "django-admin",
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T12:37:12.157Z",
+    "last_updated": "2026-11-25T11:27:24.752Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
