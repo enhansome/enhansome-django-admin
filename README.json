@@ -42,7 +42,7 @@
                 "open_issues": 7,
                 "owner": "newpanjing",
                 "repo": "simpleui",
-                "stars": 3831,
+                "stars": 3830,
                 "topics": [
                   "admin-template",
                   "django",
@@ -74,11 +74,11 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T10:21:36Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-26T10:52:22Z",
+                "open_issues": 7,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
-                "stars": 3771,
+                "stars": 3774,
                 "topics": [
                   "admin",
                   "alpinejs",
@@ -231,7 +231,7 @@
                 "id": 81565159,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T09:49:33Z",
+                "last_commit": "2026-11-26T09:33:14Z",
                 "open_issues": 1,
                 "owner": "otto-torino",
                 "repo": "django-baton",
@@ -332,8 +332,8 @@
                 "id": 770247041,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-17T12:24:16Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-26T06:54:31Z",
+                "open_issues": 2,
                 "owner": "SmartBase-SK",
                 "repo": "django-smartbase-admin",
                 "stars": 131,
@@ -394,7 +394,7 @@
                 "open_issues": 0,
                 "owner": "djing-admin",
                 "repo": "djing",
-                "stars": 7,
+                "stars": 8,
                 "topics": [
                   "admin-panel",
                   "django"
@@ -665,7 +665,7 @@
                 "id": 85814425,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-01-27T03:42:34Z",
+                "last_commit": "2026-11-26T04:03:28Z",
                 "open_issues": 36,
                 "owner": "ivelum",
                 "repo": "djangoql",
@@ -690,7 +690,7 @@
                 "open_issues": 19,
                 "owner": "dmpayton",
                 "repo": "django-admin-honeypot",
-                "stars": 1083,
+                "stars": 1084,
                 "topics": [
                   "django",
                   "python"
@@ -714,7 +714,7 @@
                 "open_issues": 23,
                 "owner": "django-admin-tools",
                 "repo": "django-admin-tools",
-                "stars": 888,
+                "stars": 889,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T11:27:24.752Z",
+    "last_updated": "2026-11-26T11:02:07.385Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
