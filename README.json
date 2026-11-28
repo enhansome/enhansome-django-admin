@@ -74,11 +74,11 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T11:06:32Z",
+                "last_commit": "2026-11-28T10:18:22Z",
                 "open_issues": 7,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
-                "stars": 3777,
+                "stars": 3779,
                 "topics": [
                   "admin",
                   "alpinejs",
@@ -231,11 +231,11 @@
                 "id": 81565159,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T09:33:14Z",
+                "last_commit": "2026-11-27T11:59:16Z",
                 "open_issues": 1,
                 "owner": "otto-torino",
                 "repo": "django-baton",
-                "stars": 998,
+                "stars": 999,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:24:52.771Z"
@@ -256,7 +256,7 @@
                 "open_issues": 14,
                 "owner": "douglasmiranda",
                 "repo": "django-admin-bootstrap",
-                "stars": 875,
+                "stars": 874,
                 "topics": [
                   "admin",
                   "bootstrap",
@@ -332,8 +332,8 @@
                 "id": 770247041,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T06:54:31Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-27T14:00:44Z",
+                "open_issues": 1,
                 "owner": "SmartBase-SK",
                 "repo": "django-smartbase-admin",
                 "stars": 131,
@@ -590,7 +590,7 @@
                 "open_issues": 13,
                 "owner": "django-import-export",
                 "repo": "django-import-export",
-                "stars": 3335,
+                "stars": 3336,
                 "topics": [
                   "csv",
                   "django",
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T10:59:27.157Z",
+    "last_updated": "2026-11-28T10:36:46.899Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
