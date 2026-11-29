@@ -21,7 +21,7 @@
                 "open_issues": 4,
                 "owner": "sehmaschine",
                 "repo": "django-grappelli",
-                "stars": 3948,
+                "stars": 3949,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:24:52.771Z"
@@ -42,7 +42,7 @@
                 "open_issues": 7,
                 "owner": "newpanjing",
                 "repo": "simpleui",
-                "stars": 3830,
+                "stars": 3829,
                 "topics": [
                   "admin-template",
                   "django",
@@ -74,11 +74,11 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:18:22Z",
+                "last_commit": "2026-11-29T10:19:39Z",
                 "open_issues": 7,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
-                "stars": 3779,
+                "stars": 3780,
                 "topics": [
                   "admin",
                   "alpinejs",
@@ -113,7 +113,7 @@
                 "open_issues": 21,
                 "owner": "viewflow",
                 "repo": "django-material",
-                "stars": 2531,
+                "stars": 2530,
                 "topics": [
                   "admin",
                   "crud",
@@ -468,7 +468,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-26T14:27:27Z",
-                "open_issues": 10,
+                "open_issues": 11,
                 "owner": "fabiocaccamo",
                 "repo": "django-colorfield",
                 "stars": 658,
@@ -789,7 +789,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:36:46.899Z",
+    "last_updated": "2026-11-29T10:37:23.698Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",
