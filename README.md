@@ -8,12 +8,12 @@ Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, 
 
 * [django-grappelli](https://github.com/sehmaschine/django-grappelli) ⭐ 3,949 | 🐛 4 | 🌐 HTML | 📅 2026-10-28
 * [django-simpleui](https://github.com/newpanjing/simpleui) ⭐ 3,829 | 🐛 7 | 🌐 Python | 📅 2026-01-13
-* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,780 | 🐛 7 | 🌐 Python | 📅 2026-11-30
-* [Django-material](https://github.com/viewflow/django-material) ⭐ 2,530 | 🐛 21 | 🌐 JavaScript | 📅 2026-05-02
+* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,780 | 🐛 5 | 🌐 Python | 📅 2026-12-01
+* [Django-material](https://github.com/viewflow/django-material) ⭐ 2,531 | 🐛 21 | 🌐 JavaScript | 📅 2026-05-02
 * [django-suit](https://github.com/darklow/django-suit) ⭐ 2,403 | 🐛 302 | 🌐 SCSS | 📅 2025-05-27
-* [django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) ⭐ 2,050 | 🐛 23 | 🌐 Python | 📅 2026-11-26
-* [django-jazzmin](https://github.com/farridav/django-jazzmin) ⭐ 1,887 | 🐛 178 | 🌐 HTML | 📅 2026-06-25
-* [django-baton](https://github.com/otto-torino/django-baton) ⭐ 999 | 🐛 1 | 🌐 Python | 📅 2026-11-27
+* [django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) ⭐ 2,050 | 🐛 24 | 🌐 Python | 📅 2026-12-01
+* [django-jazzmin](https://github.com/farridav/django-jazzmin) ⭐ 1,888 | 🐛 178 | 🌐 HTML | 📅 2026-06-25
+* [django-baton](https://github.com/otto-torino/django-baton) ⭐ 1,000 | 🐛 0 | 🌐 Python | 📅 2026-12-01
 * [django-admin-bootstrap](https://github.com/django-admin-bootstrap/django-admin-bootstrap) ⚠️ Archived
 * [django-jet-reboot](https://github.com/assem-ch/django-jet-reboot) ⭐ 496 | 🐛 40 | 🌐 CSS | 📅 2026-02-01
 * [django-semantic-admin](https://github.com/globophobe/django-semantic-admin) ⭐ 183 | 🐛 4 | 🌐 Python | 📅 2026-11-01
@@ -24,18 +24,18 @@ Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, 
 
 ### Widgets / Fields
 
-* [django-simple-captcha](https://github.com/mbi/django-simple-captcha) ⭐ 1,419 | 🐛 37 | 🌐 Python | 📅 2026-11-14 - Add captcha images to any Django form
+* [django-simple-captcha](https://github.com/mbi/django-simple-captcha) ⭐ 1,420 | 🐛 37 | 🌐 Python | 📅 2026-11-14 - Add captcha images to any Django form
 * [django-tinymce](https://github.com/jazzband/django-tinymce) ⭐ 1,357 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-16 - TinyMCE text editor integration for Django
-* [django-colorfield](https://github.com/fabiocaccamo/django-colorfield) ⭐ 658 | 🐛 11 | 🌐 Python | 📅 2026-11-26 - Color field for django models with a nice color-picker in the admin
+* [django-colorfield](https://github.com/fabiocaccamo/django-colorfield) ⭐ 658 | 🐛 12 | 🌐 Python | 📅 2026-12-01 - Color field for django models with a nice color-picker in the admin
 * [django-json-widget](https://github.com/jmrivas86/django-json-widget) ⭐ 508 | 🐛 0 | 🌐 Python | 📅 2026-11-13 - An alternative widget that makes it easy to edit the Django's JSONField
-* \[<https://github.com/bhch/django-jsonform> ⭐ 428 | 🐛 48 | 🌐 Python | 📅 2025-01-29] - A user-friendly JSON editing form for django admin.
+* \[<https://github.com/bhch/django-jsonform> ⭐ 429 | 🐛 48 | 🌐 Python | 📅 2025-01-29] - A user-friendly JSON editing form for django admin.
 * [django-image-uploader-widget](https://github.com/inventare/django-image-uploader-widget) ⭐ 63 | 🐛 5 | 🌐 HTML | 📅 2026-04-23 - An beautiful image uploader widget (and inline) for django-admin
 
 ### Actions
 
 * [django-import-export](https://github.com/django-import-export/django-import-export) ⭐ 3,336 | 🐛 13 | 🌐 Python | 📅 2026-11-24 - Django application and library for importing and exporting data with admin integration.
 * [django-adminactions](https://github.com/saxix/django-adminactions/) ⭐ 696 | 🐛 14 | 🌐 Python | 📅 2026-05-19 - Collection of useful actions to use with django.contrib.admin.ModelAdmin and/or django.contrib.admin.AdminSite
-* [django-admin-confirm](https://github.com/trangpham/django-admin-confirm/) ⭐ 137 | 🐛 12 | 🌐 Python | 📅 2026-11-01 - Adds confirmations to changes, additions and actions
+* [django-admin-confirm](https://github.com/trangpham/django-admin-confirm/) ⭐ 137 | 🐛 12 | 🌐 Python | 📅 2026-12-01 - Adds confirmations to changes, additions and actions
 
 ### Packages
 
@@ -89,4 +89,4 @@ Visit [DjangoPackages.com](https://djangopackages.org/grids/g/admin-interface/) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
