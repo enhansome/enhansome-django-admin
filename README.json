@@ -74,11 +74,11 @@
                 "id": 526497574,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T15:55:00Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-02T13:09:49Z",
+                "open_issues": 8,
                 "owner": "unfoldadmin",
                 "repo": "django-unfold",
-                "stars": 3780,
+                "stars": 3781,
                 "topics": [
                   "admin",
                   "alpinejs",
@@ -230,8 +230,8 @@
                 "id": 81565159,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T14:15:42Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-02T14:10:57Z",
+                "open_issues": 1,
                 "owner": "otto-torino",
                 "repo": "django-baton",
                 "stars": 1000,
@@ -335,7 +335,7 @@
                 "open_issues": 1,
                 "owner": "SmartBase-SK",
                 "repo": "django-smartbase-admin",
-                "stars": 131,
+                "stars": 132,
                 "topics": [
                   "django",
                   "django-admin",
@@ -525,7 +525,7 @@
                 "open_issues": 48,
                 "owner": "bhch",
                 "repo": "django-jsonform",
-                "stars": 429,
+                "stars": 430,
                 "topics": [
                   "admin",
                   "django",
@@ -788,7 +788,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:31:07.464Z",
+    "last_updated": "2026-12-03T00:39:52.915Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, Themes, Videos, Resources.",

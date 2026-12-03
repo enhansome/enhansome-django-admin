@@ -8,16 +8,16 @@ Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, 
 
 * [django-grappelli](https://github.com/sehmaschine/django-grappelli) ⭐ 3,949 | 🐛 4 | 🌐 HTML | 📅 2026-10-28
 * [django-simpleui](https://github.com/newpanjing/simpleui) ⭐ 3,829 | 🐛 7 | 🌐 Python | 📅 2026-01-13
-* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,780 | 🐛 5 | 🌐 Python | 📅 2026-12-01
+* [django-unfold](https://github.com/unfoldadmin/django-unfold) ⭐ 3,781 | 🐛 8 | 🌐 Python | 📅 2026-12-02
 * [Django-material](https://github.com/viewflow/django-material) ⭐ 2,531 | 🐛 21 | 🌐 JavaScript | 📅 2026-05-02
 * [django-suit](https://github.com/darklow/django-suit) ⭐ 2,403 | 🐛 302 | 🌐 SCSS | 📅 2025-05-27
 * [django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) ⭐ 2,050 | 🐛 24 | 🌐 Python | 📅 2026-12-01
 * [django-jazzmin](https://github.com/farridav/django-jazzmin) ⭐ 1,888 | 🐛 178 | 🌐 HTML | 📅 2026-06-25
-* [django-baton](https://github.com/otto-torino/django-baton) ⭐ 1,000 | 🐛 0 | 🌐 Python | 📅 2026-12-01
+* [django-baton](https://github.com/otto-torino/django-baton) ⭐ 1,000 | 🐛 1 | 🌐 Python | 📅 2026-12-02
 * [django-admin-bootstrap](https://github.com/django-admin-bootstrap/django-admin-bootstrap) ⚠️ Archived
 * [django-jet-reboot](https://github.com/assem-ch/django-jet-reboot) ⭐ 496 | 🐛 40 | 🌐 CSS | 📅 2026-02-01
 * [django-semantic-admin](https://github.com/globophobe/django-semantic-admin) ⭐ 183 | 🐛 4 | 🌐 Python | 📅 2026-11-01
-* [django-smartbase-admin](https://github.com/SmartBase-SK/django-smartbase-admin) ⭐ 131 | 🐛 1 | 🌐 Python | 📅 2026-11-27
+* [django-smartbase-admin](https://github.com/SmartBase-SK/django-smartbase-admin) ⭐ 132 | 🐛 1 | 🌐 Python | 📅 2026-11-27
 * [django-admin-tailwind](https://github.com/Aleksi44/django-admin-tailwind) ⭐ 64 | 🐛 6 | 🌐 HTML | 📅 2025-04-29
 * [djing](https://github.com/djing-admin/djing) ⭐ 8 | 🐛 0 | 🌐 Vue | 📅 2025-06-15
 * [django-admin-volt](https://github.com/app-generator/django-admin-volt)
@@ -28,7 +28,7 @@ Curated List of Awesome Django Admin Panel Articles, Libraries/Packages, Books, 
 * [django-tinymce](https://github.com/jazzband/django-tinymce) ⭐ 1,357 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-16 - TinyMCE text editor integration for Django
 * [django-colorfield](https://github.com/fabiocaccamo/django-colorfield) ⭐ 658 | 🐛 12 | 🌐 Python | 📅 2026-12-01 - Color field for django models with a nice color-picker in the admin
 * [django-json-widget](https://github.com/jmrivas86/django-json-widget) ⭐ 508 | 🐛 0 | 🌐 Python | 📅 2026-11-13 - An alternative widget that makes it easy to edit the Django's JSONField
-* \[<https://github.com/bhch/django-jsonform> ⭐ 429 | 🐛 48 | 🌐 Python | 📅 2025-01-29] - A user-friendly JSON editing form for django admin.
+* \[<https://github.com/bhch/django-jsonform> ⭐ 430 | 🐛 48 | 🌐 Python | 📅 2025-01-29] - A user-friendly JSON editing form for django admin.
 * [django-image-uploader-widget](https://github.com/inventare/django-image-uploader-widget) ⭐ 63 | 🐛 5 | 🌐 HTML | 📅 2026-04-23 - An beautiful image uploader widget (and inline) for django-admin
 
 ### Actions
@@ -89,4 +89,4 @@ Visit [DjangoPackages.com](https://djangopackages.org/grids/g/admin-interface/) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
